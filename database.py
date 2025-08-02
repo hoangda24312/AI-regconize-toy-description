@@ -27,6 +27,3 @@ class Database:
         else:
             self.cursor.execute(query)
         return self.cursor.fetchall()
-
-
-db = Database()
