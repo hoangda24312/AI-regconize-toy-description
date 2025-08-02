@@ -7,8 +7,8 @@ class Database:
         self.conn = mysql.connector.connect(
             host="localhost",
             user="root",
-            password="thurung243",
-            database="dang_ky_khoa_hoc",
+            password="nhập pass của bản thân vào",
+            database="tên đặt database là gì",
             use_pure = True  
         )
         self.cursor = self.conn.cursor()
@@ -27,5 +27,6 @@ class Database:
         else:
             self.cursor.execute(query)
         return self.cursor.fetchall()
+
 
 db = Database()
